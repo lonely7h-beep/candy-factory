@@ -1,0 +1,644 @@
+[
+  {
+    "__type__": "cc.SceneAsset",
+    "_name": "CandyFactory",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "_native": "",
+    "scene": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Scene",
+    "_name": "CandyFactory",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "_parent": null,
+    "_children": [
+      {
+        "__id__": 2
+      }
+    ],
+    "_active": true,
+    "_components": [],
+    "_prefab": null,
+    "_lpos": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_lrot": {
+      "__type__": "cc.Quat",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "_lscale": {
+      "__type__": "cc.Vec3",
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "_mobility": 0,
+    "_layer": 1073741824,
+    "_euler": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "autoReleaseAssets": false,
+    "_globals": {
+      "__id__": 9
+    },
+    "_id": "b0a02758-8b2a-4053-9d71-98eab6909e1a"
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Canvas",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "_parent": {
+      "__id__": 1
+    },
+    "_children": [
+      {
+        "__id__": 3
+      }
+    ],
+    "_active": true,
+    "_components": [
+      {
+        "__id__": 6
+      },
+      {
+        "__id__": 7
+      },
+      {
+        "__id__": 8
+      }
+    ],
+    "_prefab": null,
+    "_lpos": {
+      "__type__": "cc.Vec3",
+      "x": 640,
+      "y": 360,
+      "z": 0
+    },
+    "_lrot": {
+      "__type__": "cc.Quat",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "_lscale": {
+      "__type__": "cc.Vec3",
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "_mobility": 0,
+    "_layer": 33554432,
+    "_euler": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_id": "4ccY58lKdDoK3kyUxCLnBF"
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Camera",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "_parent": {
+      "__id__": 2
+    },
+    "_children": [],
+    "_active": true,
+    "_components": [
+      {
+        "__id__": 4
+      },
+      {
+        "__id__": 5
+      }
+    ],
+    "_prefab": null,
+    "_lpos": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 1000
+    },
+    "_lrot": {
+      "__type__": "cc.Quat",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "_lscale": {
+      "__type__": "cc.Vec3",
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "_mobility": 0,
+    "_layer": 33554432,
+    "_euler": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_id": "a4dAZ2CsJO/5+7mGDnMN+p"
+  },
+  {
+    "__type__": "cc.UITransform",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 3
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 100,
+      "height": 100
+    },
+    "_anchorPoint": {
+      "__type__": "cc.Vec2",
+      "x": 0.5,
+      "y": 0.5
+    },
+    "_id": "1fo7la0RZDp4bPK9lJApiU"
+  },
+  {
+    "__type__": "cc.Camera",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 3
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "_projection": 0,
+    "_priority": 100,
+    "_fov": 45,
+    "_fovAxis": 0,
+    "_orthoHeight": 667,
+    "_near": 0,
+    "_far": 1000,
+    "_color": {
+      "__type__": "cc.Color",
+      "r": 255,
+      "g": 243,
+      "b": 230,
+      "a": 255
+    },
+    "_depth": 1,
+    "_stencil": 0,
+    "_clearFlags": 7,
+    "_rect": {
+      "__type__": "cc.Rect",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "_aperture": 19,
+    "_shutter": 7,
+    "_iso": 0,
+    "_screenScale": 1,
+    "_visibility": 1107296256,
+    "_targetTexture": null,
+    "_postProcess": null,
+    "_usePostProcess": false,
+    "_cameraType": -1,
+    "_trackingType": 0,
+    "_id": "daro28LupPh44j2D7mnmVY"
+  },
+  {
+    "__type__": "cc.UITransform",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 2
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 1280,
+      "height": 720
+    },
+    "_anchorPoint": {
+      "__type__": "cc.Vec2",
+      "x": 0.5,
+      "y": 0.5
+    },
+    "_id": "aaPaCP651O9KSYYD1Gt7b0"
+  },
+  {
+    "__type__": "cc.Canvas",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 2
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "_cameraComponent": {
+      "__id__": 5
+    },
+    "_alignCanvasWithScreen": false,
+    "_id": "e47HDumgxCMa7j1S8qQqBT"
+  },
+  {
+    "__type__": "04abbJD+YJM65bCjqovX8JZ",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 2
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "bgFactory": {
+      "__uuid__": "43268dcb-5fdd-43a1-b2e6-a12a04d1f12f@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "bgFactoryFever": {
+      "__uuid__": "0047feb6-91a6-496a-9614-6e05183d817a@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "beltSurfaceTile": {
+      "__uuid__": "508db801-c508-4e64-9899-7cc317fb9c60@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "beltRailFrame": {
+      "__uuid__": "f99551c1-c90c-475e-ba4d-d0ac6febd8e6@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "machineChute": {
+      "__uuid__": "98798b21-d356-428e-a22d-de9e3fe76dab@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "gearBig": {
+      "__uuid__": "56c79d06-5456-46a8-b054-009b8b1878c9@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "gearSmall": {
+      "__uuid__": "86853b85-f53d-4002-8bf3-cc5c87b783c6@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "propPipeElbow": {
+      "__uuid__": "7cfc2f7a-4691-473f-b403-545f587ee414@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "candyStrawberry": {
+      "__uuid__": "27a3719a-3845-480f-ae65-fef4ef3fc8a5@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "candyLemon": {
+      "__uuid__": "f9ab04db-0c25-4298-9014-b7fbce39b722@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "candyMint": {
+      "__uuid__": "2ee17f0d-e5af-4266-8f20-521454015f8b@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "candyBad": {
+      "__uuid__": "15de270a-00a3-43b2-91a5-2c888924956c@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "candyRainbow": {
+      "__uuid__": "a6c52d4e-f81e-46b8-9d06-5dab67f525b1@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "jarBodyBack": {
+      "__uuid__": "98f370c9-c50d-4854-bfe0-18bc1cd9f988@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "jarGlassFront": {
+      "__uuid__": "5b77a6f1-0ac2-4233-bcfb-068a30c4e47d@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "jarLidGold": {
+      "__uuid__": "888a1038-aaae-40b5-9386-3cec2d1efba4@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "jarLabelCard": {
+      "__uuid__": "4fc0e0a9-42b4-4f50-8a37-3e6482ecdaba@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "jarFillStrawberry": {
+      "__uuid__": "c12fbb43-5d9d-44ff-a921-fa9f95933abd@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "jarFillLemon": {
+      "__uuid__": "d3ec4f81-f482-4ff8-8670-2a7b0280cfba@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "jarFillMint": {
+      "__uuid__": "4d2cd0a4-e933-4a60-8c5d-674c671c6726@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "trashBinBody": {
+      "__uuid__": "73519ab2-4b12-4603-973d-82dc2dbcfac5@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "trashBinLid": {
+      "__uuid__": "e625ca5f-5682-416b-a1ba-f7e62e1e90f9@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "uiCardPill": {
+      "__uuid__": "e5dc21b8-a83c-4850-a18e-b97663df5b2e@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "uiPopupPanel": {
+      "__uuid__": "aee545ae-f52a-49e9-9789-b761b1d6f05f@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "uiBtnPink": {
+      "__uuid__": "f26fb649-b604-4da9-90b6-fd685a4b16e7@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "uiBtnGreen": {
+      "__uuid__": "7717c7e8-ae74-4292-b8d8-d48625335d2d@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "uiFeverBarBg": {
+      "__uuid__": "b70c1493-aa51-41e5-ba8c-4b47109d27b4@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "uiFeverBarFill": {
+      "__uuid__": "1d83f015-a697-4f91-9a76-fe1228cd8f77@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "uiLogoTitle": {
+      "__uuid__": "5425491d-f3c8-444a-a629-29c1cef9249e@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "iconHeartFull": {
+      "__uuid__": "db0c0b48-63b5-4a6f-bba8-fa3c38abd926@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "iconHeartEmpty": {
+      "__uuid__": "4bd619ea-9ba8-41f0-93c1-1aa5da75ef94@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "iconStarCoin": {
+      "__uuid__": "ff85a9b7-6b2a-4741-a2e6-9a9fc8f35881@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "iconSoundOn": {
+      "__uuid__": "fedb3091-969a-4e2b-a0cb-df106d2d7637@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "iconSoundOff": {
+      "__uuid__": "be2638d5-3e6d-4f78-b858-5f8b98abadea@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "iconPause": {
+      "__uuid__": "7561c59a-6d79-4f9b-b2ad-636cb379e8d8@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "uiBubbleNext": {
+      "__uuid__": "d5247b4f-b68f-4636-92fa-d9e61ba2748a@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "iconStarGold": {
+      "__uuid__": "b064d441-73f6-4aa4-91e2-c341a6b225a4@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "iconStarEmpty": {
+      "__uuid__": "fde24560-94aa-475b-866a-0cd4e23d13a0@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "iconModeStage": {
+      "__uuid__": "1980b668-2e52-4b58-90f8-35c441c2d0e4@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "iconModeEndless": {
+      "__uuid__": "1accf7f7-a076-451d-9f75-05c25aec2bae@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "uiComboBurst": {
+      "__uuid__": "ba384933-234f-46e8-990c-a2a1d2320b56@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "uiSortFrame": {
+      "__uuid__": "744bf56b-63eb-48e6-896b-d856a33a1d68@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "vfxSparkle": {
+      "__uuid__": "4e33aeb3-058a-40d6-8577-98132d7ac30f@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "vfxConfetti": {
+      "__uuid__": "fb33e81e-915c-4c8b-9c94-752d60328089@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "vfxPuff": {
+      "__uuid__": "6e906bb0-bb94-46e1-958f-114d50bacb20@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "vfxDot": {
+      "__uuid__": "48790d27-dbc5-415e-ac70-ae6658c180e4@f9941",
+      "__expectedType__": "cc.SpriteFrame"
+    },
+    "gameFont": {
+      "__uuid__": "3fcffeb8-2833-4b0f-b81f-55c923face0a",
+      "__expectedType__": "cc.TTFFont"
+    },
+    "_id": "08GI+MCjdGIYaXAacWBeiP"
+  },
+  {
+    "__type__": "cc.SceneGlobals",
+    "ambient": {
+      "__id__": 10
+    },
+    "shadows": {
+      "__id__": 11
+    },
+    "_skybox": {
+      "__id__": 12
+    },
+    "fog": {
+      "__id__": 13
+    },
+    "octree": {
+      "__id__": 14
+    },
+    "skin": {
+      "__id__": 15
+    },
+    "lightProbeInfo": {
+      "__id__": 16
+    },
+    "postSettings": {
+      "__id__": 17
+    },
+    "bakedWithStationaryMainLight": false,
+    "bakedWithHighpLightmap": false
+  },
+  {
+    "__type__": "cc.AmbientInfo",
+    "_skyColorHDR": {
+      "__type__": "cc.Vec4",
+      "x": 0.2,
+      "y": 0.5,
+      "z": 0.8,
+      "w": 0.520833125
+    },
+    "_skyColor": {
+      "__type__": "cc.Vec4",
+      "x": 0.2,
+      "y": 0.5,
+      "z": 0.8,
+      "w": 0.520833125
+    },
+    "_skyIllumHDR": 20000,
+    "_skyIllum": 20000,
+    "_groundAlbedoHDR": {
+      "__type__": "cc.Vec4",
+      "x": 0.2,
+      "y": 0.2,
+      "z": 0.2,
+      "w": 1
+    },
+    "_groundAlbedo": {
+      "__type__": "cc.Vec4",
+      "x": 0.2,
+      "y": 0.2,
+      "z": 0.2,
+      "w": 1
+    },
+    "_skyColorLDR": {
+      "__type__": "cc.Vec4",
+      "x": 0.2,
+      "y": 0.5,
+      "z": 0.8,
+      "w": 1
+    },
+    "_skyIllumLDR": 20000,
+    "_groundAlbedoLDR": {
+      "__type__": "cc.Vec4",
+      "x": 0.2,
+      "y": 0.2,
+      "z": 0.2,
+      "w": 1
+    }
+  },
+  {
+    "__type__": "cc.ShadowsInfo",
+    "_enabled": false,
+    "_type": 0,
+    "_normal": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "_distance": 0,
+    "_planeBias": 1,
+    "_shadowColor": {
+      "__type__": "cc.Color",
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 76
+    },
+    "_maxReceived": 4,
+    "_size": {
+      "__type__": "cc.Vec2",
+      "x": 1024,
+      "y": 1024
+    }
+  },
+  {
+    "__type__": "cc.SkyboxInfo",
+    "_envLightingType": 0,
+    "_envmapHDR": null,
+    "_envmap": null,
+    "_envmapLDR": null,
+    "_diffuseMapHDR": null,
+    "_diffuseMapLDR": null,
+    "_enabled": false,
+    "_useHDR": true,
+    "_editableMaterial": null,
+    "_reflectionHDR": null,
+    "_reflectionLDR": null,
+    "_rotationAngle": 0
+  },
+  {
+    "__type__": "cc.FogInfo",
+    "_type": 0,
+    "_fogColor": {
+      "__type__": "cc.Color",
+      "r": 200,
+      "g": 200,
+      "b": 200,
+      "a": 255
+    },
+    "_enabled": false,
+    "_fogDensity": 0.3,
+    "_fogStart": 0.5,
+    "_fogEnd": 300,
+    "_fogAtten": 5,
+    "_fogTop": 1.5,
+    "_fogRange": 1.2,
+    "_accurate": false
+  },
+  {
+    "__type__": "cc.OctreeInfo",
+    "_enabled": false,
+    "_minPos": {
+      "__type__": "cc.Vec3",
+      "x": -1024,
+      "y": -1024,
+      "z": -1024
+    },
+    "_maxPos": {
+      "__type__": "cc.Vec3",
+      "x": 1024,
+      "y": 1024,
+      "z": 1024
+    },
+    "_depth": 8
+  },
+  {
+    "__type__": "cc.SkinInfo",
+    "_enabled": true,
+    "_blurRadius": 0.01,
+    "_sssIntensity": 3
+  },
+  {
+    "__type__": "cc.LightProbeInfo",
+    "_giScale": 1,
+    "_giSamples": 1024,
+    "_bounces": 2,
+    "_reduceRinging": 0,
+    "_showProbe": true,
+    "_showWireframe": true,
+    "_showConvex": false,
+    "_data": null,
+    "_lightProbeSphereVolume": 1
+  },
+  {
+    "__type__": "cc.PostSettingsInfo",
+    "_toneMappingType": 0
+  }
+]
